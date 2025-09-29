@@ -148,7 +148,7 @@ export default function Home() {
             </div>
             <h2 className="text-3xl md:text-5xl font-extrabold mb-8 tracking-tight">
               Revolutionising AI
-              <span className="block bg-gradient-to-r from-yellow-400 via-orange-400 to-red-400 bg-clip-text text-transparent mt-2">
+              <span className="block bg-gradient-to-r from-yellow-400 via-orange-400 to-red-400 bg-clip-text text-transparent mt-2 leading-tight">
                 Together
               </span>
             </h2>
